@@ -15,7 +15,15 @@
     "huizhiaiaiiam": "2026-12-18",
     "walidboulanouarfreefall": "2026-12-18",
     "xzx34paperdraw": "2026-12-18",
-    "mistral5nanoandflash": "2026-12-18"
+    "mistral5nanoandflash": "2026-12-18",
+    "frontiercutbenchbenchmarkingaiagentsforprofessionalvideoeditingandcreation": "2026-12-19",
+    "duplexkvunderstandingandlearningkvcacheevictioninfullduplexspeechmodels": "2026-12-19",
+    "liesdamnedliesandaibenchmarks": "2026-12-19",
+    "anthropicsrattlelanguage": "2026-12-19",
+    "showhn1079toksononertx3090withmistral5nano95b": "2026-12-19",
+    "jdopensourceanydive": "2026-12-19",
+    "geminihelium": "2026-12-19",
+    "gptlive12withfullduplexvideo": "2026-12-19"
   },
   "urls": {
     "https://arxiv.org/abs/2612.25122v1": "2026-12-17",
@@ -33,6 +41,14 @@
     "https://github.com/huizhi-ai/AI-IAM": "2026-12-18",
     "https://github.com/walidboulanouar/freefall": "2026-12-18",
     "https://github.com/xzx34/PaperDraw": "2026-12-18",
-    "https://mistral.ai/news/mistral-5/": "2026-12-18"
+    "https://mistral.ai/news/mistral-5/": "2026-12-18",
+    "https://arxiv.org/abs/2612.29424v1": "2026-12-19",
+    "https://arxiv.org/abs/2612.29415v1": "2026-12-19",
+    "https://hamel.dev/blog/posts/benchmarks/": "2026-12-19",
+    "https://github.com/anthropics/rattle": "2026-12-19",
+    "https://github.com/V3sr/chonk.cpp": "2026-12-19",
+    "https://github.com/jd-opensource/AnyDive": "2026-12-19",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/": "2026-12-19",
+    "https://openai.com/index/introducing-gpt-live-1-2/": "2026-12-19"
   }
 }
