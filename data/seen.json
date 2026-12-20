@@ -23,7 +23,15 @@
     "showhn1079toksononertx3090withmistral5nano95b": "2026-12-19",
     "jdopensourceanydive": "2026-12-19",
     "geminihelium": "2026-12-19",
-    "gptlive12withfullduplexvideo": "2026-12-19"
+    "gptlive12withfullduplexvideo": "2026-12-19",
+    "jointdiscretediffusion": "2026-12-20",
+    "anthropicisbecomingoneofthegreatestthreatstoscientificfreedom": "2026-12-20",
+    "dontpayclaudeapirates": "2026-12-20",
+    "mitnoclaudelicensemitnc10": "2026-12-20",
+    "rustyardorgrustyard": "2026-12-20",
+    "bndrwebob": "2026-12-20",
+    "tielixirblenderanything": "2026-12-20",
+    "expandingoursafeguardsonairesearch": "2026-12-20"
   },
   "urls": {
     "https://arxiv.org/abs/2612.25122v1": "2026-12-17",
@@ -49,6 +57,14 @@
     "https://github.com/V3sr/chonk.cpp": "2026-12-19",
     "https://github.com/jd-opensource/AnyDive": "2026-12-19",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/": "2026-12-19",
-    "https://openai.com/index/introducing-gpt-live-1-2/": "2026-12-19"
+    "https://openai.com/index/introducing-gpt-live-1-2/": "2026-12-19",
+    "https://arxiv.org/abs/2612.29437v1": "2026-12-20",
+    "https://twitter.com/mark_k/status/2134189805395120497": "2026-12-20",
+    "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": "2026-12-20",
+    "https://github.com/the-shop/mitnc": "2026-12-20",
+    "https://github.com/rustyardorg/rustyard": "2026-12-20",
+    "https://github.com/Bndrwe/bob": "2026-12-20",
+    "https://github.com/TiElixir/blender-anything": "2026-12-20",
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-20"
   }
 }
