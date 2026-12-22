@@ -38,7 +38,15 @@
     "igotalivefeedofeveryonesgeminichattitles": "2026-12-21",
     "askhnfutureofai": "2026-12-21",
     "luxiropensourcefulltextvectorandfacetedsearchwithanalyticsengine": "2026-12-21",
-    "showhntinycamerawithlidarandslamfordronesandrobots": "2026-12-21"
+    "showhntinycamerawithlidarandslamfordronesandrobots": "2026-12-21",
+    "soloselfsupervisedonpolicyrlfromofflineagentinteractions": "2026-12-22",
+    "auroruatrainingvlmsintoopensourcerobotuseagentswithreflectivefinetuning": "2026-12-22",
+    "canmisalignmentspiraloutofcontrolinaiagentteams": "2026-12-22",
+    "uploadyouragentlogstoaccelerateopensourcellmresearch": "2026-12-22",
+    "sudhendrapretrainindex": "2026-12-22",
+    "danielou1208stardive": "2026-12-22",
+    "openaivoyager": "2026-12-22",
+    "4kmaliciousagentskillsonskillsshdeliverawindowsinfostealer": "2026-12-22"
   },
   "urls": {
     "https://arxiv.org/abs/2612.25122v1": "2026-12-17",
@@ -79,6 +87,14 @@
     "https://paul.koeck.dev/writeups/gemini-chat-titles": "2026-12-21",
     "https://news.ycombinator.com/item?id=50977135": "2026-12-21",
     "https://luxir.org/": "2026-12-21",
-    "https://mightycamera.com/pro": "2026-12-21"
+    "https://mightycamera.com/pro": "2026-12-21",
+    "https://arxiv.org/abs/2612.31328v1": "2026-12-22",
+    "https://arxiv.org/abs/2612.31345v1": "2026-12-22",
+    "https://arxiv.org/abs/2612.31309v1": "2026-12-22",
+    "https://commontraces.org/": "2026-12-22",
+    "https://github.com/Sudhendra/pretrain-index": "2026-12-22",
+    "https://github.com/DanielOu1208/stardive": "2026-12-22",
+    "https://openai.com/index/voyager/": "2026-12-22",
+    "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/": "2026-12-22"
   }
 }
