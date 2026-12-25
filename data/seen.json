@@ -1,13 +1,5 @@
 {
   "titles": {
-    "roborsibenchbenchmarkingrecursiveselfimprovementinembodiedagents": "2026-12-17",
-    "newdeepseekflashbeatssonnet55andgpt6astraonourcodingbenchmark": "2026-12-17",
-    "aiunderminesdecadesofresearchoneffectiveproblemsolving": "2026-12-17",
-    "exploitgarbageplumb": "2026-12-17",
-    "icodehqicodedive": "2026-12-17",
-    "xsseragx": "2026-12-17",
-    "geminititanium": "2026-12-17",
-    "googletopay1bletschoolsoptoutofaimodeinftcsettlement": "2026-12-17",
     "unittestsforcircuitboardsclosingthefeedbackloopforaihardwaredesign": "2026-12-18",
     "mindandhandunifyingvisualimaginationandtooluseforvisualreasoning": "2026-12-18",
     "recklessselfimprovementmeasuringifaiscanbetrustedwithaidevelopment": "2026-12-18",
@@ -54,17 +46,17 @@
     "vunokfertoasartex": "2026-12-23",
     "khang99klorca": "2026-12-23",
     "claudeopus56requiresdataretentionbydefault": "2026-12-23",
-    "mistraldiscoveryfrontieraiinthehandsofscientists": "2026-12-23"
+    "mistraldiscoveryfrontieraiinthehandsofscientists": "2026-12-23",
+    "websitebenchcanaiagentsrebuildwebsitesthroughbrowserexploration": "2026-12-25",
+    "theharnessoneagentharnessforanythingthatacts": "2026-12-25",
+    "jensenhuangsaysnvidiawillnowbeafrontieraimodelcompany": "2026-12-25",
+    "opensourceaibackersareorganizingforawashingtonfight": "2026-12-25",
+    "pyckamilskyfall": "2026-12-25",
+    "erfanzarinferrax": "2026-12-25",
+    "thomheinrichpiratecontextprotocol": "2026-12-25",
+    "yetonealma": "2026-12-25"
   },
   "urls": {
-    "https://arxiv.org/abs/2612.25122v1": "2026-12-17",
-    "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark": "2026-12-17",
-    "https://www.fast.ai/posts/2026-12-09-problem-finding/": "2026-12-17",
-    "https://github.com/Exploit-Garbage/Plumb": "2026-12-17",
-    "https://github.com/icodehq/icode-dive": "2026-12-17",
-    "https://github.com/xsser/agx": "2026-12-17",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/": "2026-12-17",
-    "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/": "2026-12-17",
     "https://arxiv.org/abs/2612.27211v1": "2026-12-18",
     "https://arxiv.org/abs/2612.27115v1": "2026-12-18",
     "https://arxiv.org/abs/2612.27214v1": "2026-12-18",
@@ -111,6 +103,14 @@
     "https://github.com/vunokfertoas/artex": "2026-12-23",
     "https://github.com/khang99kl/orca": "2026-12-23",
     "https://claude.com/changelog/claude-opus-5-6-data-retention": "2026-12-23",
-    "https://mistral.ai/news/mistral-discovery/": "2026-12-23"
+    "https://mistral.ai/news/mistral-discovery/": "2026-12-23",
+    "https://arxiv.org/abs/2612.39766v1": "2026-12-25",
+    "https://arxiv.org/abs/2612.39739v1": "2026-12-25",
+    "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda": "2026-12-25",
+    "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight": "2026-12-25",
+    "https://github.com/PycKamil/skyfall": "2026-12-25",
+    "https://github.com/erfanzar/inferrax": "2026-12-25",
+    "https://github.com/thom-heinrich/piratecontextprotocol": "2026-12-25",
+    "https://github.com/yetone/alma": "2026-12-25"
   }
 }
