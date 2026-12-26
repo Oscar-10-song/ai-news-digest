@@ -1,13 +1,5 @@
 {
   "titles": {
-    "unittestsforcircuitboardsclosingthefeedbackloopforaihardwaredesign": "2026-12-18",
-    "mindandhandunifyingvisualimaginationandtooluseforvisualreasoning": "2026-12-18",
-    "recklessselfimprovementmeasuringifaiscanbetrustedwithaidevelopment": "2026-12-18",
-    "claudeconjectures": "2026-12-18",
-    "huizhiaiaiiam": "2026-12-18",
-    "walidboulanouarfreefall": "2026-12-18",
-    "xzx34paperdraw": "2026-12-18",
-    "mistral5nanoandflash": "2026-12-18",
     "frontiercutbenchbenchmarkingaiagentsforprofessionalvideoeditingandcreation": "2026-12-19",
     "duplexkvunderstandingandlearningkvcacheevictioninfullduplexspeechmodels": "2026-12-19",
     "liesdamnedliesandaibenchmarks": "2026-12-19",
@@ -54,17 +46,17 @@
     "pyckamilskyfall": "2026-12-25",
     "erfanzarinferrax": "2026-12-25",
     "thomheinrichpiratecontextprotocol": "2026-12-25",
-    "yetonealma": "2026-12-25"
+    "yetonealma": "2026-12-25",
+    "rsibenchcanaiagentsimprovetheirownharnesses": "2026-12-26",
+    "ramulusamultiagentsystemforsustainedresearchfromfirstideatoclosure": "2026-12-26",
+    "memoryinthelastplacestoredrecordsforcodingagentswithaboundednetloss": "2026-12-26",
+    "askhndoesanthropicuseoptedoutclaudetracestobuildrlenvironments": "2026-12-26",
+    "showhnrogueeditopenweightlanguagemodelswithoutusingarefusalvector": "2026-12-26",
+    "pingdotggt3os": "2026-12-26",
+    "gwevansskills": "2026-12-26",
+    "abomination81magicscraper": "2026-12-26"
   },
   "urls": {
-    "https://arxiv.org/abs/2612.27211v1": "2026-12-18",
-    "https://arxiv.org/abs/2612.27115v1": "2026-12-18",
-    "https://arxiv.org/abs/2612.27214v1": "2026-12-18",
-    "https://www.anthropic.com/conjectures": "2026-12-18",
-    "https://github.com/huizhi-ai/AI-IAM": "2026-12-18",
-    "https://github.com/walidboulanouar/freefall": "2026-12-18",
-    "https://github.com/xzx34/PaperDraw": "2026-12-18",
-    "https://mistral.ai/news/mistral-5/": "2026-12-18",
     "https://arxiv.org/abs/2612.29424v1": "2026-12-19",
     "https://arxiv.org/abs/2612.29415v1": "2026-12-19",
     "https://hamel.dev/blog/posts/benchmarks/": "2026-12-19",
@@ -111,6 +103,14 @@
     "https://github.com/PycKamil/skyfall": "2026-12-25",
     "https://github.com/erfanzar/inferrax": "2026-12-25",
     "https://github.com/thom-heinrich/piratecontextprotocol": "2026-12-25",
-    "https://github.com/yetone/alma": "2026-12-25"
+    "https://github.com/yetone/alma": "2026-12-25",
+    "https://arxiv.org/abs/2612.41450v1": "2026-12-26",
+    "https://arxiv.org/abs/2612.41435v1": "2026-12-26",
+    "https://arxiv.org/abs/2612.41406v1": "2026-12-26",
+    "https://news.ycombinator.com/item?id=51050528": "2026-12-26",
+    "https://github.com/italianconcerto/roguelm": "2026-12-26",
+    "https://github.com/pingdotgg/t3os": "2026-12-26",
+    "https://github.com/gwevans/skills": "2026-12-26",
+    "https://github.com/Abomination81/magic-scraper": "2026-12-26"
   }
 }
