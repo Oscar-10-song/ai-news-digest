@@ -1,13 +1,5 @@
 {
   "titles": {
-    "frontiercutbenchbenchmarkingaiagentsforprofessionalvideoeditingandcreation": "2026-12-19",
-    "duplexkvunderstandingandlearningkvcacheevictioninfullduplexspeechmodels": "2026-12-19",
-    "liesdamnedliesandaibenchmarks": "2026-12-19",
-    "anthropicsrattlelanguage": "2026-12-19",
-    "showhn1079toksononertx3090withmistral5nano95b": "2026-12-19",
-    "jdopensourceanydive": "2026-12-19",
-    "geminihelium": "2026-12-19",
-    "gptlive12withfullduplexvideo": "2026-12-19",
     "jointdiscretediffusion": "2026-12-20",
     "anthropicisbecomingoneofthegreatestthreatstoscientificfreedom": "2026-12-20",
     "dontpayclaudeapirates": "2026-12-20",
@@ -54,17 +46,17 @@
     "showhnrogueeditopenweightlanguagemodelswithoutusingarefusalvector": "2026-12-26",
     "pingdotggt3os": "2026-12-26",
     "gwevansskills": "2026-12-26",
-    "abomination81magicscraper": "2026-12-26"
+    "abomination81magicscraper": "2026-12-26",
+    "ruar1scalingreinforcementlearningacrossheterogeneoussimulatorsforrobotuseagents": "2026-12-27",
+    "wambeatsvlaonmosttasksinacontrolledcomparison": "2026-12-27",
+    "loopedweightspaceprogrammingllmwrittentransformersforlongalgorithmicreasoning": "2026-12-27",
+    "frontieraiarrivesinlaptopsizedopenmodelsapproximately11monthslater": "2026-12-27",
+    "abandonmentofsafemedicaladvicebyllmsunderpatientresistance": "2026-12-27",
+    "cosyaicooperativeselfhosting": "2026-12-27",
+    "khang99klaipentest": "2026-12-27",
+    "contextdotdevslopsans": "2026-12-27"
   },
   "urls": {
-    "https://arxiv.org/abs/2612.29424v1": "2026-12-19",
-    "https://arxiv.org/abs/2612.29415v1": "2026-12-19",
-    "https://hamel.dev/blog/posts/benchmarks/": "2026-12-19",
-    "https://github.com/anthropics/rattle": "2026-12-19",
-    "https://github.com/V3sr/chonk.cpp": "2026-12-19",
-    "https://github.com/jd-opensource/AnyDive": "2026-12-19",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/": "2026-12-19",
-    "https://openai.com/index/introducing-gpt-live-1-2/": "2026-12-19",
     "https://arxiv.org/abs/2612.29437v1": "2026-12-20",
     "https://twitter.com/mark_k/status/2134189805395120497": "2026-12-20",
     "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": "2026-12-20",
@@ -111,6 +103,14 @@
     "https://github.com/italianconcerto/roguelm": "2026-12-26",
     "https://github.com/pingdotgg/t3os": "2026-12-26",
     "https://github.com/gwevans/skills": "2026-12-26",
-    "https://github.com/Abomination81/magic-scraper": "2026-12-26"
+    "https://github.com/Abomination81/magic-scraper": "2026-12-26",
+    "https://arxiv.org/abs/2612.41437v1": "2026-12-27",
+    "https://arxiv.org/abs/2612.41454v1": "2026-12-27",
+    "https://arxiv.org/abs/2612.41432v1": "2026-12-27",
+    "https://epoch.ai/data-insights/laptop-open-models-eci-gap": "2026-12-27",
+    "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F": "2026-12-27",
+    "https://cosyai.org/cooperative-self-hosting/": "2026-12-27",
+    "https://github.com/khang99kl/ai-pentest": "2026-12-27",
+    "https://github.com/context-dot-dev/slopsans": "2026-12-27"
   }
 }
