@@ -1,13 +1,5 @@
 {
   "titles": {
-    "jointdiscretediffusion": "2026-12-20",
-    "anthropicisbecomingoneofthegreatestthreatstoscientificfreedom": "2026-12-20",
-    "dontpayclaudeapirates": "2026-12-20",
-    "mitnoclaudelicensemitnc10": "2026-12-20",
-    "rustyardorgrustyard": "2026-12-20",
-    "bndrwebob": "2026-12-20",
-    "tielixirblenderanything": "2026-12-20",
-    "expandingoursafeguardsonairesearch": "2026-12-20",
     "executableannotationsofsaefeatures": "2026-12-21",
     "blockanthropictrafficfromyourwebsites": "2026-12-21",
     "mistral5architecturenotes": "2026-12-21",
@@ -54,17 +46,17 @@
     "abandonmentofsafemedicaladvicebyllmsunderpatientresistance": "2026-12-27",
     "cosyaicooperativeselfhosting": "2026-12-27",
     "khang99klaipentest": "2026-12-27",
-    "contextdotdevslopsans": "2026-12-27"
+    "contextdotdevslopsans": "2026-12-27",
+    "mogepaparetoawaremultiobjectivesearchinreflectivetextevolution": "2026-12-28",
+    "auditingllmasajudgebiasesindecisionmodels": "2026-12-28",
+    "worldshoptrainingfreesceneeditingforinteractiveworldmodels": "2026-12-28",
+    "nvidiasaichipsuse69ofworldeuvcapacityupfrom1in2023": "2026-12-28",
+    "japanswordoftheyearisgyurareruatermforlosingyourjobtoai": "2026-12-28",
+    "dedicatedcryptanalysissafeguardsforgemini": "2026-12-28",
+    "intelgpud270softwarereadyforevolvingaimodels": "2026-12-28",
+    "aidebtinsurancecostsurgestorecordlevel": "2026-12-28"
   },
   "urls": {
-    "https://arxiv.org/abs/2612.29437v1": "2026-12-20",
-    "https://twitter.com/mark_k/status/2134189805395120497": "2026-12-20",
-    "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": "2026-12-20",
-    "https://github.com/the-shop/mitnc": "2026-12-20",
-    "https://github.com/rustyardorg/rustyard": "2026-12-20",
-    "https://github.com/Bndrwe/bob": "2026-12-20",
-    "https://github.com/TiElixir/blender-anything": "2026-12-20",
-    "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-20",
     "https://arxiv.org/abs/2612.29416v1": "2026-12-21",
     "https://github.com/LEXUGE/robotic": "2026-12-21",
     "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html": "2026-12-21",
@@ -111,6 +103,14 @@
     "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F": "2026-12-27",
     "https://cosyai.org/cooperative-self-hosting/": "2026-12-27",
     "https://github.com/khang99kl/ai-pentest": "2026-12-27",
-    "https://github.com/context-dot-dev/slopsans": "2026-12-27"
+    "https://github.com/context-dot-dev/slopsans": "2026-12-27",
+    "https://arxiv.org/abs/2612.41428v1": "2026-12-28",
+    "https://arxiv.org/abs/2612.41429v1": "2026-12-28",
+    "https://arxiv.org/abs/2612.41455v1": "2026-12-28",
+    "https://epoch.ai/data-insights/nvidia-euv-capacity-share": "2026-12-28",
+    "https://www.nippon.com/en/articles/-/58275": "2026-12-28",
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/": "2026-12-28",
+    "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html": "2026-12-28",
+    "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de": "2026-12-28"
   }
 }
