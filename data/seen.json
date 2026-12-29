@@ -1,12 +1,5 @@
 {
   "titles": {
-    "executableannotationsofsaefeatures": "2026-12-21",
-    "blockanthropictrafficfromyourwebsites": "2026-12-21",
-    "mistral5architecturenotes": "2026-12-21",
-    "igotalivefeedofeveryonesgeminichattitles": "2026-12-21",
-    "askhnfutureofai": "2026-12-21",
-    "luxiropensourcefulltextvectorandfacetedsearchwithanalyticsengine": "2026-12-21",
-    "showhntinycamerawithlidarandslamfordronesandrobots": "2026-12-21",
     "soloselfsupervisedonpolicyrlfromofflineagentinteractions": "2026-12-22",
     "auroruatrainingvlmsintoopensourcerobotuseagentswithreflectivefinetuning": "2026-12-22",
     "canmisalignmentspiraloutofcontrolinaiagentteams": "2026-12-22",
@@ -54,16 +47,17 @@
     "japanswordoftheyearisgyurareruatermforlosingyourjobtoai": "2026-12-28",
     "dedicatedcryptanalysissafeguardsforgemini": "2026-12-28",
     "intelgpud270softwarereadyforevolvingaimodels": "2026-12-28",
-    "aidebtinsurancecostsurgestorecordlevel": "2026-12-28"
+    "aidebtinsurancecostsurgestorecordlevel": "2026-12-28",
+    "stronglylanguagecentriccausalworldmodels": "2026-12-29",
+    "anthropicengineerconfirmsputtingatrojaninclaudedesktop": "2026-12-29",
+    "themindofadeepseekengineer": "2026-12-29",
+    "fastapinowsupportsmcppoweredbyfastmcp": "2026-12-29",
+    "checkifclaudestrojanranonyourdevice": "2026-12-29",
+    "agentlylabsopenfactory": "2026-12-29",
+    "sherwinvisheshbungee": "2026-12-29",
+    "alisharjeellbuadive": "2026-12-29"
   },
   "urls": {
-    "https://arxiv.org/abs/2612.29416v1": "2026-12-21",
-    "https://github.com/LEXUGE/robotic": "2026-12-21",
-    "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html": "2026-12-21",
-    "https://paul.koeck.dev/writeups/gemini-chat-titles": "2026-12-21",
-    "https://news.ycombinator.com/item?id=50977135": "2026-12-21",
-    "https://luxir.org/": "2026-12-21",
-    "https://mightycamera.com/pro": "2026-12-21",
     "https://arxiv.org/abs/2612.31328v1": "2026-12-22",
     "https://arxiv.org/abs/2612.31345v1": "2026-12-22",
     "https://arxiv.org/abs/2612.31309v1": "2026-12-22",
@@ -111,6 +105,14 @@
     "https://www.nippon.com/en/articles/-/58275": "2026-12-28",
     "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/": "2026-12-28",
     "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html": "2026-12-28",
-    "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de": "2026-12-28"
+    "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de": "2026-12-28",
+    "https://arxiv.org/abs/2612.41447v1": "2026-12-29",
+    "https://twitter.com/addyosmani/status/2137276318526148657": "2026-12-29",
+    "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer": "2026-12-29",
+    "https://fastapi.tiangolo.com/tutorial/mcp/": "2026-12-29",
+    "https://github.com/LayoutXML/Umber-Finch-check": "2026-12-29",
+    "https://github.com/AgentlyLabs/OpenFactory": "2026-12-29",
+    "https://github.com/sherwinvishesh/bungee": "2026-12-29",
+    "https://github.com/AliSharjeell/BUADive": "2026-12-29"
   }
 }
