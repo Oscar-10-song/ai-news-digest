@@ -1,13 +1,5 @@
 {
   "titles": {
-    "soloselfsupervisedonpolicyrlfromofflineagentinteractions": "2026-12-22",
-    "auroruatrainingvlmsintoopensourcerobotuseagentswithreflectivefinetuning": "2026-12-22",
-    "canmisalignmentspiraloutofcontrolinaiagentteams": "2026-12-22",
-    "uploadyouragentlogstoaccelerateopensourcellmresearch": "2026-12-22",
-    "sudhendrapretrainindex": "2026-12-22",
-    "danielou1208stardive": "2026-12-22",
-    "openaivoyager": "2026-12-22",
-    "4kmaliciousagentskillsonskillsshdeliverawindowsinfostealer": "2026-12-22",
     "llmagentscanbeatcommercialedatoolfromscratch": "2026-12-23",
     "stridekvacceleratingbatchedlongcontextdecodingviaperiodicreuseofretrievedkvcache": "2026-12-23",
     "claudewontfinishanxssauditonmyownwebsitewithoutdefenseaccess": "2026-12-23",
@@ -55,17 +47,17 @@
     "checkifclaudestrojanranonyourdevice": "2026-12-29",
     "agentlylabsopenfactory": "2026-12-29",
     "sherwinvisheshbungee": "2026-12-29",
-    "alisharjeellbuadive": "2026-12-29"
+    "alisharjeellbuadive": "2026-12-29",
+    "reelvolverecursivelyselfevolvingcodevideoagents": "2026-12-30",
+    "constantsharecomputeoptimalrecursiveselfimprovement": "2026-12-30",
+    "dsparselongcontextkvretrievalforparallelspeculativedecoding": "2026-12-30",
+    "imstartingtofeellikeineedalawyerpresentwhentalkingtoclaude": "2026-12-30",
+    "marlin4b26gbmodelbeatingmistral24bandgemma12bat115ts": "2026-12-30",
+    "abedelezassemblium": "2026-12-30",
+    "andrewbabogflow4ai": "2026-12-30",
+    "hhakobianclaudus": "2026-12-30"
   },
   "urls": {
-    "https://arxiv.org/abs/2612.31328v1": "2026-12-22",
-    "https://arxiv.org/abs/2612.31345v1": "2026-12-22",
-    "https://arxiv.org/abs/2612.31309v1": "2026-12-22",
-    "https://commontraces.org/": "2026-12-22",
-    "https://github.com/Sudhendra/pretrain-index": "2026-12-22",
-    "https://github.com/DanielOu1208/stardive": "2026-12-22",
-    "https://openai.com/index/voyager/": "2026-12-22",
-    "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/": "2026-12-22",
     "https://arxiv.org/abs/2612.35488v1": "2026-12-23",
     "https://arxiv.org/abs/2612.35527v1": "2026-12-23",
     "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27": "2026-12-23",
@@ -113,6 +105,14 @@
     "https://github.com/LayoutXML/Umber-Finch-check": "2026-12-29",
     "https://github.com/AgentlyLabs/OpenFactory": "2026-12-29",
     "https://github.com/sherwinvishesh/bungee": "2026-12-29",
-    "https://github.com/AliSharjeell/BUADive": "2026-12-29"
+    "https://github.com/AliSharjeell/BUADive": "2026-12-29",
+    "https://arxiv.org/abs/2612.45391v1": "2026-12-30",
+    "https://arxiv.org/abs/2612.45343v1": "2026-12-30",
+    "https://arxiv.org/abs/2612.45354v1": "2026-12-30",
+    "https://twitter.com/dennisivy11/status/2137618379943084101": "2026-12-30",
+    "https://github.com/simeronAI/marlin": "2026-12-30",
+    "https://github.com/abedelez/assemblium": "2026-12-30",
+    "https://github.com/andrew-babo/gflow4ai": "2026-12-30",
+    "https://github.com/HHAKOBIAN/claudus": "2026-12-30"
   }
 }
