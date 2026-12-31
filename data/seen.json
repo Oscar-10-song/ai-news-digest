@@ -1,13 +1,5 @@
 {
   "titles": {
-    "llmagentscanbeatcommercialedatoolfromscratch": "2026-12-23",
-    "stridekvacceleratingbatchedlongcontextdecodingviaperiodicreuseofretrievedkvcache": "2026-12-23",
-    "claudewontfinishanxssauditonmyownwebsitewithoutdefenseaccess": "2026-12-23",
-    "askhnwheredidyoumovetofromclaudecode": "2026-12-23",
-    "vunokfertoasartex": "2026-12-23",
-    "khang99klorca": "2026-12-23",
-    "claudeopus56requiresdataretentionbydefault": "2026-12-23",
-    "mistraldiscoveryfrontieraiinthehandsofscientists": "2026-12-23",
     "websitebenchcanaiagentsrebuildwebsitesthroughbrowserexploration": "2026-12-25",
     "theharnessoneagentharnessforanythingthatacts": "2026-12-25",
     "jensenhuangsaysnvidiawillnowbeafrontieraimodelcompany": "2026-12-25",
@@ -55,17 +47,17 @@
     "marlin4b26gbmodelbeatingmistral24bandgemma12bat115ts": "2026-12-30",
     "abedelezassemblium": "2026-12-30",
     "andrewbabogflow4ai": "2026-12-30",
-    "hhakobianclaudus": "2026-12-30"
+    "hhakobianclaudus": "2026-12-30",
+    "tonerimprovingmuonandadamwwithinputgeometry": "2026-12-31",
+    "worv0nativerobotcontrolwithmemoryandreasoningfromsimulateddemonstrations": "2026-12-31",
+    "trojanworkersindecentralizedllminference": "2026-12-31",
+    "howllmsworkanintuitiveandvisualguide": "2026-12-31",
+    "shroomsmdrecreationaldrugsforyouragent": "2026-12-31",
+    "skydivelightskydivelight": "2026-12-31",
+    "aleshaprotundra": "2026-12-31",
+    "motionsitesaicinematicscroll": "2026-12-31"
   },
   "urls": {
-    "https://arxiv.org/abs/2612.35488v1": "2026-12-23",
-    "https://arxiv.org/abs/2612.35527v1": "2026-12-23",
-    "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27": "2026-12-23",
-    "https://news.ycombinator.com/item?id=51002896": "2026-12-23",
-    "https://github.com/vunokfertoas/artex": "2026-12-23",
-    "https://github.com/khang99kl/orca": "2026-12-23",
-    "https://claude.com/changelog/claude-opus-5-6-data-retention": "2026-12-23",
-    "https://mistral.ai/news/mistral-discovery/": "2026-12-23",
     "https://arxiv.org/abs/2612.39766v1": "2026-12-25",
     "https://arxiv.org/abs/2612.39739v1": "2026-12-25",
     "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda": "2026-12-25",
@@ -113,6 +105,14 @@
     "https://github.com/simeronAI/marlin": "2026-12-30",
     "https://github.com/abedelez/assemblium": "2026-12-30",
     "https://github.com/andrew-babo/gflow4ai": "2026-12-30",
-    "https://github.com/HHAKOBIAN/claudus": "2026-12-30"
+    "https://github.com/HHAKOBIAN/claudus": "2026-12-30",
+    "https://arxiv.org/abs/2612.47176v1": "2026-12-31",
+    "https://arxiv.org/abs/2612.47164v1": "2026-12-31",
+    "https://arxiv.org/abs/2612.47153v1": "2026-12-31",
+    "https://www.jonathanlhuang.com/llms/": "2026-12-31",
+    "https://github.com/xraymemory/shrooms.md": "2026-12-31",
+    "https://github.com/skydivelight/SkydiveLight": "2026-12-31",
+    "https://github.com/alesha-pro/Tundra": "2026-12-31",
+    "https://github.com/Motionsites-AI/cinematic-scroll": "2026-12-31"
   }
 }
