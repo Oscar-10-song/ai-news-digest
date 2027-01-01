@@ -55,7 +55,15 @@
     "shroomsmdrecreationaldrugsforyouragent": "2026-12-31",
     "skydivelightskydivelight": "2026-12-31",
     "aleshaprotundra": "2026-12-31",
-    "motionsitesaicinematicscroll": "2026-12-31"
+    "motionsitesaicinematicscroll": "2026-12-31",
+    "threatprotectionconfigurationforaiassistedprogramming": "2027-01-01",
+    "qmimicsimpleandfasthumanoidmotiontrackingwithmodelfreeoffpolicyreinforcementlear": "2027-01-01",
+    "chatgptdesktopuploadslocalcodewithtrainingandanalyticsoff": "2027-01-01",
+    "claudesiftbeaconevidence": "2027-01-01",
+    "lusoraibloodphone": "2027-01-01",
+    "deadinternetstudioswetpixels": "2027-01-01",
+    "colombo77trapman": "2027-01-01",
+    "jdcomtotrain100kengineerstorunrobotsremotely": "2027-01-01"
   },
   "urls": {
     "https://arxiv.org/abs/2612.39766v1": "2026-12-25",
@@ -113,6 +121,14 @@
     "https://github.com/xraymemory/shrooms.md": "2026-12-31",
     "https://github.com/skydivelight/SkydiveLight": "2026-12-31",
     "https://github.com/alesha-pro/Tundra": "2026-12-31",
-    "https://github.com/Motionsites-AI/cinematic-scroll": "2026-12-31"
+    "https://github.com/Motionsites-AI/cinematic-scroll": "2026-12-31",
+    "https://arxiv.org/abs/2612.49152v1": "2027-01-01",
+    "https://arxiv.org/abs/2612.49114v1": "2027-01-01",
+    "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass": "2027-01-01",
+    "https://github.com/DavidBellamy/claude-sift-beacon-evidence": "2027-01-01",
+    "https://github.com/lusor-ai/blood-phone": "2027-01-01",
+    "https://github.com/DeadInternetStudios/wet-pixels": "2027-01-01",
+    "https://github.com/colombo-77/Trapman": "2027-01-01",
+    "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/": "2027-01-01"
   }
 }
