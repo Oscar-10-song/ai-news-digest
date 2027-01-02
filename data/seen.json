@@ -1,13 +1,5 @@
 {
   "titles": {
-    "websitebenchcanaiagentsrebuildwebsitesthroughbrowserexploration": "2026-12-25",
-    "theharnessoneagentharnessforanythingthatacts": "2026-12-25",
-    "jensenhuangsaysnvidiawillnowbeafrontieraimodelcompany": "2026-12-25",
-    "opensourceaibackersareorganizingforawashingtonfight": "2026-12-25",
-    "pyckamilskyfall": "2026-12-25",
-    "erfanzarinferrax": "2026-12-25",
-    "thomheinrichpiratecontextprotocol": "2026-12-25",
-    "yetonealma": "2026-12-25",
     "rsibenchcanaiagentsimprovetheirownharnesses": "2026-12-26",
     "ramulusamultiagentsystemforsustainedresearchfromfirstideatoclosure": "2026-12-26",
     "memoryinthelastplacestoredrecordsforcodingagentswithaboundednetloss": "2026-12-26",
@@ -63,17 +55,17 @@
     "lusoraibloodphone": "2027-01-01",
     "deadinternetstudioswetpixels": "2027-01-01",
     "colombo77trapman": "2027-01-01",
-    "jdcomtotrain100kengineerstorunrobotsremotely": "2027-01-01"
+    "jdcomtotrain100kengineerstorunrobotsremotely": "2027-01-01",
+    "personalosworldbenchmarkingpersistentpersonalagentsinrealcomputerenvironments": "2027-01-02",
+    "sapienceahybridarchitectureforlongcontextreasoningandcontinuallearning": "2027-01-02",
+    "understandingtheprinciplesandtechniquesofefficientllminference": "2027-01-02",
+    "silentinfluencehowminimalinteragentcontextshapesllmbehavior": "2027-01-02",
+    "askhnwhattoolsareyouusingtoavoidailockin": "2027-01-02",
+    "newerclaudeseemsmorewillingtoimplementusertracking": "2027-01-02",
+    "sunmodzapicgrep": "2027-01-02",
+    "kingao294voicedive": "2027-01-02"
   },
   "urls": {
-    "https://arxiv.org/abs/2612.39766v1": "2026-12-25",
-    "https://arxiv.org/abs/2612.39739v1": "2026-12-25",
-    "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda": "2026-12-25",
-    "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight": "2026-12-25",
-    "https://github.com/PycKamil/skyfall": "2026-12-25",
-    "https://github.com/erfanzar/inferrax": "2026-12-25",
-    "https://github.com/thom-heinrich/piratecontextprotocol": "2026-12-25",
-    "https://github.com/yetone/alma": "2026-12-25",
     "https://arxiv.org/abs/2612.41450v1": "2026-12-26",
     "https://arxiv.org/abs/2612.41435v1": "2026-12-26",
     "https://arxiv.org/abs/2612.41406v1": "2026-12-26",
@@ -129,6 +121,14 @@
     "https://github.com/lusor-ai/blood-phone": "2027-01-01",
     "https://github.com/DeadInternetStudios/wet-pixels": "2027-01-01",
     "https://github.com/colombo-77/Trapman": "2027-01-01",
-    "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/": "2027-01-01"
+    "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/": "2027-01-01",
+    "https://arxiv.org/abs/2612.51073v1": "2027-01-02",
+    "https://arxiv.org/abs/2612.51130v1": "2027-01-02",
+    "https://arxiv.org/abs/2612.51084v1": "2027-01-02",
+    "https://arxiv.org/abs/2612.51184v1": "2027-01-02",
+    "https://news.ycombinator.com/item?id=51147014": "2027-01-02",
+    "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking": "2027-01-02",
+    "https://github.com/sunmodza/picgrep": "2027-01-02",
+    "https://github.com/KinGao294/voicedive": "2027-01-02"
   }
 }
